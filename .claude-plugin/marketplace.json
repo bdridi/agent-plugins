@@ -1,0 +1,18 @@
+{
+  "name": "bdridi",
+  "description": "Bilel Dridi's plugins for coding agents, each one in its own repository.",
+  "owner": {
+    "name": "Bilel Dridi"
+  },
+  "plugins": [
+    {
+      "name": "harness",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/bdridi/harness.git",
+        "path": "kit"
+      },
+      "description": "My own harness for coding agents: skills to read an agent's answer at a glance and to walk through a design before it is coded."
+    }
+  ]
+}
