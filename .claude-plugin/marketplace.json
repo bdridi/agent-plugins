@@ -6,13 +6,13 @@
   },
   "plugins": [
     {
-      "name": "harness",
+      "name": "mainstay",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/bdridi/harness.git",
         "path": "kit"
       },
-      "description": "My own harness for coding agents: skills to read an agent's answer at a glance and to walk through a design before it is coded."
+      "description": "My own harness for coding agents: skills to read an agent's answer at a glance, to walk through a design before it is coded, and to build with clean code, TDD, DDD and UX."
     }
   ]
 }
